@@ -1,1 +1,5 @@
 [Enumera y describe los modos de juego.]
+
+1 Inicio juego modo oscuro
+2 Pasas a modo creativo
+3 Modo fin
